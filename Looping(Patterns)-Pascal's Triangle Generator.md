@@ -28,8 +28,29 @@ To write a Python program that generates **Pascal's Triangle** using numbers. Th
 
 ## 🧪 Program
 Add Code Here
-
+'''
+def fact(a):
+    f=1
+    if a>0:
+        for i in range(1,a+1):
+            f*=i
+    return f
+rows=int(input())
+for x in range(1,rows+1):
+    for y in range(1,x+1):
+        c=fact(x-1)//(fact(y-1)*(fact(x-y)))
+        print(c,end=" ")
+    print(" ")
+'''
 ## Sample Output
+'''
+PS C:\Users\acer\Desktop\python_projects\Module-2> & 'C:\Users\acer\AppData\Local\Programs\Python\Python314\python.exe' 'c:\Users\acer\Desktop\python_projects\Module-2\pascals_triangle.py'
+3
+1  
+1 1  
+1 2 1  
+'''
+<img width="1449" height="134" alt="image" src="https://github.com/user-attachments/assets/9e0be582-9c36-45fc-8ba1-dbaf4979eb16" />
 
 ## Result
 

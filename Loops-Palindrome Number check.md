@@ -17,6 +17,26 @@ To write a Python program that checks whether a given number is a **palindrome**
 
 ## 🧾 Program
 Add code Here
+'''
+num=int(input())
+temp=num
+rev=0
+while temp>0:
+    rev=(10*rev)+temp%10
+    temp=temp//10
+if rev==num:
+    print("number is a palindrome")
+else:
+    print("it is not a palindrome")
+'''
 ## Output
+'''
+PS C:\Users\acer\Desktop\python_projects\Module-2> & 'C:\Users\acer\AppData\Local\Programs\Python\Python314\python.exe' 'c:\Users\acer\Desktop\python_projects\Module-2\pascals_triangle.py'
+3
+1  
+1 1  
+1 2 1  
+'''
+<img width="1450" height="136" alt="image" src="https://github.com/user-attachments/assets/3b20f8a5-d9ff-403c-99ec-e58825cf6da5" />
 
 ## Result
